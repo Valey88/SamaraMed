@@ -81,7 +81,7 @@ export default function Details() {
               fontStyle: "italic",
             }}
           >
-            ИП Байгузова Д.А. «SamaraMed»
+            ИП Козляков Е.С. «SamaraMed»
           </Typography>
         </Box>
         <Box
@@ -100,20 +100,26 @@ export default function Details() {
           <List>
             {[
               {
-                label: "Адрес",
-                value:
-                  "ИНН 632209957009, Россия, Самарская обл., г. Самара, пр-кт Кирова, д. 365, кв. 93",
+                label: "Реквизиты ИП",
+                value: "ИНН 631234636127, ОГРНИП 326632700119681",
               },
-              { label: "БИК", value: "044525974" },
-              { label: "Корр. счёт", value: "330101810145250000974" },
-              { label: "Расчётный счёт", value: "40802810400008124772" },
+              {
+                label: "Юридический адрес",
+                value:
+                  "443034, Россия, Самарская обл., г. Самара, ул. Юбилейная, д. 53А, кв. 62",
+              },
+              { label: "Банк", value: "АО «ТБанк» (ИНН 7710140679)" },
+              { label: "Юр. адрес банка", value: "127287, г. Москва, ул. Хуторская 2-я, д. 38А, стр. 26" },
+              { label: "БИК банка", value: "044525974" },
+              { label: "Корр. счёт", value: "30101810145250000974" },
+              { label: "Расчётный счёт", value: "40802810200009830799" },
               { label: "Email", value: "doverie.sam63@mail.ru" },
-            ].map((item, index) => (
+            ].map((item, index, arr) => (
               <ListItem
                 key={index}
                 sx={{
                   py: 1.5,
-                  borderBottom: index < 4 ? "1px solid #e0e0e0" : "none",
+                  borderBottom: index < arr.length - 1 ? "1px solid #e0e0e0" : "none",
                   transition: "background-color 0.2s ease",
                   "&:hover": {
                     backgroundColor: "#f5f5f5",
