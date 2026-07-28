@@ -46,7 +46,7 @@ export default function Footer() {
                 mb: 2,
               }}
             >
-              ИП Байгузова «SamaraMed»
+              ИП Козляков Е.С. «SamaraMed»
             </Typography>
           </Box>
           <Box
@@ -150,7 +150,7 @@ export default function Footer() {
             variant="body2"
             sx={{ color: "#ffffff", fontSize: { xs: "0.9rem", md: "1rem" } }}
           >
-            ИП Байгузова «SamaraMed». Все права защищены.
+            ИП Козляков Е.С. «SamaraMed». Все права защищены.
           </Typography>
           <Box sx={{ display: "flex", alignItems: "center", gap: 2 }}>
             <Link
